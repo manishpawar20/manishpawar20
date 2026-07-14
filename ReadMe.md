@@ -1,5 +1,5 @@
 - 👋 Hi, I'm @manishpawar20
-- 🎓 Currently pursuing a Diploma in Computer Engineering
+- 🎓 Currently completed a Diploma in Computer Engineering
 - 💡 Passionate about technology, learning new things, and solving problems
 - 🎮 Gamer at heart and developer by passion
 - 📫 Reach me via email: **mspawar4620@gmail.com**
