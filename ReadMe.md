@@ -1,8 +1,8 @@
 Hey there! 👋 I'm Manish Pawar
-🎓 Currently pursuing **B.E. in Computer Engineering at MGM College of Engineering and Technology, Kamothe.**
-🤖 Currently learning **AI Engineering** and exploring how to build AI-powered applications.
-💡 Passionate about technology, learning new things, building projects, and solving problems.
-🎮 Gamer at heart and developer by passion.
+- 🎓 Currently pursuing **B.E. in Computer Engineering at MGM College of Engineering and Technology, Kamothe.**
+- 🤖 Currently learning **AI Engineering** and exploring how to build AI-powered applications.
+- 💡 Passionate about technology, learning new things, building projects, and solving problems.
+- 🎮 Gamer at heart and developer by passion.
 
 🚀 What I'm Currently Learning
 - Python Programming
