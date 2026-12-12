@@ -1,17 +1,26 @@
-- 👋 Hi, I'm @manishpawar20
-- 🎓 Currently completed a Diploma in Computer Engineering
-- 💡 Passionate about technology, learning new things, and solving problems
-- 🎮 Gamer at heart and developer by passion
-- 📫 Reach me via email: **mspawar4620@gmail.com**
+Hey there! 👋 I'm Manish Pawar
+🎓 Currently pursuing **B.E. in Computer Engineering at MGM College of Engineering and Technology, Kamothe.**
+🤖 Currently learning **AI Engineering** and exploring how to build AI-powered applications.
+💡 Passionate about technology, learning new things, building projects, and solving problems.
+🎮 Gamer at heart and developer by passion.
 
-🚀 My Skills
-- DSA with C 
+🚀 What I'm Currently Learning
+- Python Programming
+- AI Engineering
+- Generative AI & LLMs
+- AI APIs and Integration
+- Building AI-powered applications
+
+🛠️ My Skills
+- DSA with C
 - OOP with C++
-- DBMS with MySQL
-  
+- Python (Learning)
+
 🌐 Connect with Me
-- LinkedIn : https://www.linkedin.com/in/manishpawar4912/
-- Instagram : https://www.instagram.com/manish.pawar20/
+- LinkedIn: https://www.linkedin.com/in/manishpawar4912/
+- Instagram: https://www.instagram.com/manish.pawar20/
+
+📩 Feel free to connect and collaborate!
 
 
 <!---
