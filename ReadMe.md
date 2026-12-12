@@ -11,7 +11,7 @@
   
 🌐 Connect with Me
 - LinkedIn : https://www.linkedin.com/in/manishpawar4912/
-- Instagram : https://www.instagram.com/manish_pawar_20/
+- Instagram : https://www.instagram.com/manish.pawar20/
 
 
 <!---
